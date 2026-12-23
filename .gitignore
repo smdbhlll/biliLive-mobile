@@ -1,0 +1,14 @@
+*.iml
+.gradle/
+.idea/
+local.properties
+build/
+app/build/
+app/src/main/jniLibs/
+rust-core/target/
+*.jks
+*.keystore
+*.apk
+*.aab
+.DS_Store
+previews_v2/

@@ -1,0 +1,2 @@
+-keep class com.bililive.mobile.core.RustCore { *; }
+-keep class com.bililive.mobile.data.** { *; }
